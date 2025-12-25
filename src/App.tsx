@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "./components/layout/Header";
 import Index from "./pages/Index";
 import AssignmentPage from "./pages/AssignmentPage";
+import PracticePage from "./pages/PracticePage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -21,6 +22,7 @@ const App = () => (
           <main className="flex-1">
             <Routes>
               <Route path="/" element={<Index />} />
+              <Route path="/practice" element={<PracticePage />} />
               <Route path="/assignment/:id" element={<AssignmentPage />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
